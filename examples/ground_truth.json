@@ -1,0 +1,16 @@
+{
+  "note": "Example schema for future real-model blind evaluation.",
+  "model_id": "example-open-model",
+  "architecture": {
+    "family": "transformer",
+    "layers": 12,
+    "hidden_size": 768
+  },
+  "training": {
+    "objective": "causal_lm",
+    "stages": ["pretraining", "sft"]
+  },
+  "data": {
+    "domains": ["text", "code"]
+  }
+}
