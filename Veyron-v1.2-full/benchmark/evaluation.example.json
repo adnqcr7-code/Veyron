@@ -1,0 +1,16 @@
+{
+  "name": "local independent-label suite",
+  "cases": [
+    {
+      "id": "replace-with-a-real-model",
+      "checkpoint": "../models/model.safetensors",
+      "ground_truth": {
+        "available": true,
+        "architecture_family": "transformer-like",
+        "layers": 12,
+        "hidden_size": 768,
+        "is_causal_lm": true
+      }
+    }
+  ]
+}

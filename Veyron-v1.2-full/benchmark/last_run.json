@@ -1,0 +1,15 @@
+{
+  "benchmark": "Veyron synthetic weight-only benchmark v1",
+  "ground_truth": {
+    "architecture_family": "transformer-like",
+    "layers": 3,
+    "hidden_size": 32,
+    "parameter_count": 53472
+  },
+  "checks": {
+    "architecture_family": true,
+    "layers": true,
+    "hidden_size": true
+  },
+  "accuracy": 1.0
+}
