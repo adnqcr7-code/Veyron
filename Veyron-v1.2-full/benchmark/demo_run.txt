@@ -1,0 +1,35 @@
+VEYRON v1
+============================================================
+Parameters : 37,024 (0.0000B)
+Tensors    : 21
+Fingerprint: 0594587ef01c5ce7aee0ae735d26c56c...
+
+Findings:
+  [94%] architecture_family: transformer-like
+  [96%] attention: attention projections detected
+  [95%] feed_forward: MLP/FFN detected
+  [93%] normalization: normalization detected
+  [92%] embedding: input embedding detected
+  [78%] output_head: output head detected
+  [92%] layer_count_estimate: 2
+  [97%] hidden_size_clue: 32
+
+Hypotheses:
+  [58%] training_objective_clue: causal-language-model-like architecture
+
+Boundary:
+  Exact training script: NOT CLAIMED
+  Exact dataset:        NOT CLAIMED
+
+Report: /mnt/data/Veyron-v1-full/benchmark/demo_report.json
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/generated/interface/models.py", line 32317, in hydrate_crdt_from_proto
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.L2TH2Y5coc/artifact_tool_v2-2.8.22/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
